@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+polars
+fastexcel
+python-calamine
+openpyxl
+pyarrow
+threadpoolctl
+ipython
+jupyterlab
