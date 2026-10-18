@@ -1,0 +1,21 @@
+experiment,fit_sample,converged,iterations,max_iter,warning
+Minimal,Full development,False,2000,2000,"lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+Prepared,Full development,True,494,2000,
+Zero filling,Full development,True,549,2000,
+No missing indicators,Full development,True,408,2000,
+No power transform,Full development,True,786,2000,
+No standardisation,Full development,False,2000,2000,"lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+Prepared + PCA,Full development,True,31,2000,
+Prepared + balanced weights,Full development,True,675,2000,

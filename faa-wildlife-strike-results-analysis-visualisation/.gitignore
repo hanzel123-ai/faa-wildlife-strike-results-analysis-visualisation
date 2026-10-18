@@ -1,0 +1,15 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+dataset/*
+!dataset/README.md
+!dataset/Public.xlsx
+outputs/
+*.pkl
+*.zip
+.DS_Store
+Thumbs.db
+
